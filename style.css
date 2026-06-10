@@ -1,0 +1,333 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+:root{
+--espresso:#2C1810;
+--coffee:#6F4E37;
+--caramel:#D4A373;
+--cream:#FAEDCD;
+--light:#FFF8F0;
+--dark:#1f1f1f;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:var(--light);
+color:var(--dark);
+line-height:1.7;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(
+rgba(0,0,0,0.5),
+rgba(0,0,0,0.5)
+),
+url("banner.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 8%;
+backdrop-filter:blur(10px);
+background:rgba(0,0,0,0.15);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-family:'Playfair Display',serif;
+font-size:30px;
+font-weight:700;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:var(--caramel);
+}
+
+/* HERO CONTENT */
+
+.hero-content{
+max-width:800px;
+margin:auto;
+text-align:center;
+padding-top:180px;
+}
+
+.hero-content h1{
+font-family:'Playfair Display',serif;
+font-size:78px;
+line-height:1.1;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:20px;
+max-width:650px;
+margin:auto;
+margin-bottom:35px;
+}
+
+.btn{
+display:inline-block;
+background:var(--caramel);
+color:var(--espresso);
+padding:15px 40px;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+transition:.4s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+box-shadow:0 15px 30px rgba(212,163,115,.4);
+}
+
+/* SECTIONS */
+
+section{
+padding:100px 8%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:60px;
+}
+
+.section-title h2{
+font-family:'Playfair Display',serif;
+font-size:48px;
+color:var(--espresso);
+}
+
+/* ABOUT */
+
+.about{
+text-align:center;
+max-width:900px;
+margin:auto;
+font-size:18px;
+}
+
+/* MENU */
+
+.menu{
+background:var(--cream);
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.menu-card{
+background:white;
+border-radius:25px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.menu-card:hover{
+transform:translateY(-10px);
+}
+
+.menu-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.menu-card h3{
+padding:20px 20px 10px;
+font-size:22px;
+}
+
+.menu-card p{
+padding:0 20px 25px;
+color:#666;
+}
+
+/* FEATURES */
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.feature-card{
+background:white;
+padding:35px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.feature-card:hover{
+transform:translateY(-10px);
+}
+
+.feature-card h3{
+margin-bottom:15px;
+color:var(--espresso);
+}
+
+/* GALLERY */
+
+.gallery{
+background:#fff;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.gallery-grid img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+}
+
+.gallery-grid img:hover{
+transform:scale(1.05);
+}
+
+/* REVIEWS */
+
+.reviews{
+background:var(--cream);
+}
+
+.review-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.review-card{
+background:white;
+padding:30px;
+text-align:center;
+border-radius:25px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.review-card:hover{
+transform:translateY(-8px);
+}
+
+.review-card img{
+width:90px;
+height:90px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:15px;
+border:4px solid var(--caramel);
+}
+
+.review-card h4{
+margin-bottom:10px;
+font-size:20px;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+background:
+linear-gradient(
+135deg,
+#f7e9d7,
+#fff8f0
+);
+}
+
+.contact p{
+font-size:18px;
+margin-bottom:12px;
+}
+
+/* FOOTER */
+
+footer{
+background:var(--espresso);
+color:white;
+text-align:center;
+padding:25px;
+}
+
+/* SCROLL ANIMATION EFFECT */
+
+.menu-card,
+.feature-card,
+.review-card,
+.gallery-grid img{
+transition:
+transform .4s,
+box-shadow .4s;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero-content{
+padding-top:140px;
+}
+
+.hero-content h1{
+font-size:48px;
+}
+
+nav{
+flex-direction:column;
+gap:20px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.section-title h2{
+font-size:36px;
+}
+
+}
